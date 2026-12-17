@@ -1,0 +1,6 @@
+precision 96 certified 5162 skipped 56 max depth 25
+profiles 13 weighted lower bound [0.00015498956414118336753772669130379 +/- 6.11e-36] weight sum [9.784337311060178191182100168704000000 +/- 5.87e-37]
+Decimal KL minimum 0.000154989564141183367537726691303794097130363316447
+rejected rate .3898, uniform replacement and three broken type constraints
+series enclosure: certified 22882 omitted 60
+16 tensor coordinates OK, path counts 3944 8
